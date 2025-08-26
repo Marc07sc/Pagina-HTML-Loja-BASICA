@@ -1,0 +1,138 @@
+/*Reset Inicial*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Body*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #10d9e7;
+    color: #333;
+}
+
+/*Header*/
+
+header {
+    background-color: #4385ff;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header .logo-canto {
+    display: flex;
+    height: 65px;
+    float: left;
+    margin: 10px;
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/*Banner*/
+
+.banner {
+    /*background-color: #29a9e4;*/
+    background-image: url(./PromoInv.jpg);
+    background-repeat: no-repeat;
+    background-size: con; /* 3. Redimensione a imagem para cobrir a div */
+    background-position: center; /* 4. Centre a imagem */
+    width: 100%; /* Defina uma largura (ex: 100%) */
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner h1 {
+    font-family: fantasy;
+    font-size: 90px;
+    font-weight: bold;
+    font-style: italic;
+    color: #ff0000;
+}
+
+/*Produtos*/
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.card {
+    width: 200px;
+    height: 280px;
+    background-color: rgb(11, 219, 133);
+    border: 3px solid #b5f8f3;
+    padding: 20px;
+    text-align: center;
+    border: 3px solid #ee6755;
+    border-radius: 6px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.card button {
+    padding: 10px 15px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/*Rodapé*/
+
+footer {
+    background-color: #f32d2d;
+    height: 120px;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    font-style: oblique;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+
